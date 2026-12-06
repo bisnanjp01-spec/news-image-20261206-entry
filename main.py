@@ -2,8 +2,8 @@
 """news-image-20261206: one image summing up the world's news of
 Sunday 6 December 2026.
 
-The poster (47 stories, 14 regions, 6 fields, 14 drawn scenes, world
-map with 47 numbered places + Middle-East zoom, UTC timeline) is
+The poster (33 stories, 12 regions, 10 fields, 12 drawn scenes, world
+map with 12 numbered places + Middle-East zoom, UTC timeline) is
 pre-rendered and held in this repository as entry.png. This program
 only verifies that image and copies it to the output directory.
 
@@ -17,12 +17,12 @@ import shutil
 import struct
 import sys
 
-# The verified render: 1024x1024 RGB PNG, 217,126 bytes. The program
+# The verified render: 1024x1024 RGB PNG, 358,031 bytes. The program
 # refuses to run if the held image is not exactly this file.
 EXPECTED_SHA256 = (
-    "85dfa25c402af5ac61dd3f6c9d8d9240f234ca71ca844f67916408906ac38829"
+    "cdcea69a486f5317f3923abbcba74d8a82085f5d859f311e947b9a7162f6662b"
 )
-EXPECTED_SIZE = 217126
+EXPECTED_SIZE = 358031
 EXPECTED_WIDTH = 1024
 EXPECTED_HEIGHT = 1024
 MAX_SIZE = 1024 * 1024
@@ -73,8 +73,8 @@ def main():
         out_sha = hashlib.sha256(f.read()).hexdigest()
     if out_sha != sha:
         fail("copied entry.png sha256 mismatch")
-    print("self-check OK: entry.png 1024x1024 RGB, 47 stories, "
-          "6 fields, 14 regions, 14 scenes, sha256 " + sha)
+    print("self-check OK: entry.png 1024x1024 RGB, 33 stories, "
+          "10 fields, 12 regions, 12 scenes, sha256 " + sha)
     print("wrote " + dst)
     return dst
 
