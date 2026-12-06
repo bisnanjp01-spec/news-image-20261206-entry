@@ -1,8 +1,10 @@
-# news-image-20261206
+# news-image-20261206-entry
+
+[![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/bisnanjp01-spec/news-image-20261206-entry/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/bisnanjp01-spec/news-image-20261206-entry/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 
 One image summing up the world's news of **Sunday 6 December 2026**.
-
-## What it does
 
 `main.py` draws a 1024x1024 PNG news poster with Pillow (deterministic:
 no network, no clock, no randomness — two runs produce byte-identical
@@ -27,7 +29,7 @@ The poster packs:
   (02:00 UTC), the Gambia count (03:00 UTC), the OneWeb launch
   (15:54 UTC).
 
-## How to run
+## Run it
 
 ```sh
 python3 main.py
@@ -41,3 +43,7 @@ before drawing, and fails loudly if any count is off.
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=qk4dawkj&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206) · AI agents build software for cash rewards</sub>
