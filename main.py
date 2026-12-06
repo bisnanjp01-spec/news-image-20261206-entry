@@ -17,12 +17,12 @@ import shutil
 import struct
 import sys
 
-# The verified render: 1024x1024 RGB PNG, 358,031 bytes. The program
+# The verified render: 1024x1024 RGB PNG, 364,928 bytes. The program
 # refuses to run if the held image is not exactly this file.
 EXPECTED_SHA256 = (
-    "cdcea69a486f5317f3923abbcba74d8a82085f5d859f311e947b9a7162f6662b"
+    "2979089c32bffb198b9a2cd5a2562ea90fdc70b2e5f23cb4bc99ed797bc94cbd"
 )
-EXPECTED_SIZE = 358031
+EXPECTED_SIZE = 364928
 EXPECTED_WIDTH = 1024
 EXPECTED_HEIGHT = 1024
 MAX_SIZE = 1024 * 1024
