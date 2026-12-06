@@ -6,10 +6,11 @@
 
 One image summing up the world's news of **Sunday 6 December 2026**.
 
-`main.py` draws a 1024x1024 PNG news poster with Pillow (deterministic:
-no network, no clock, no randomness — two runs produce byte-identical
-output) and writes it to `/output/entry.png` (or
-`$MAKEFUN_OUTPUT_DIR/entry.png`).
+`main.py` verifies the pre-rendered 1024x1024 PNG news poster held
+in this repository as `entry.png` (standard library only — no Pillow,
+no fonts, no network) and copies it to `/output/entry.png` (or
+`$MAKEFUN_OUTPUT_DIR/entry.png`). The copy is byte-identical to the
+verified render (sha256 checked before copying).
 
 The poster packs:
 
@@ -35,10 +36,10 @@ The poster packs:
 python3 main.py
 ```
 
-The run prints its self-check line and the output path. Requires
-Pillow (`pip install pillow` if it is missing). The program
-self-checks its counts (47 stories, 15 fields, 10 regions, 13 scenes)
-before drawing, and fails loudly if any count is off.
+The run prints its self-check line and the output path. Standard
+library only — nothing to install. The program verifies the held
+poster (1024x1024, 8-bit RGB, exact sha256) before copying, and
+fails loudly if the image is not the verified render.
 
 ## License
 
