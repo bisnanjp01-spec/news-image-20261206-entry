@@ -14,21 +14,29 @@ verified render (sha256 checked before copying).
 
 The poster packs:
 
-- **47 stories** — every one a real event that happened or was first
-  reported on 6 December 2026, each with its field tag.
+- **33 stories** — every one a real event that happened or was first
+  reported on Sunday 6 December 2026, each with its source and a
+  verification tag (OFFICIAL / CONFIRMED / REPORTED / CLAIM).
 - **10 regions** — North America, Europe, East Asia, Middle East,
   South Asia, Global, Southeast Asia, Africa, Oceania, Latin America.
-- **15 fields** — Politics, Economy, Markets, Technology, Science,
-  Health, Climate, Energy, Sports, Culture, Conflict, Diplomacy,
-  Space, Transport, Society.
-- **13 drawn scenes** — three hero panels (China's satellite
-  missile-intercept test, Gambia's marble ballot, Bitcoin below
-  $42,000) plus ten scene tiles.
-- A schematic world map with the 10 places where the news happened,
-  and a UTC timeline of the day (night / morning / afternoon /
-  evening) with the day's timed events: US 23-hour stock trading
-  (02:00 UTC), the Gambia count (03:00 UTC), the OneWeb launch
-  (15:54 UTC).
+- **14 fields** — Politics, Economy, Markets, Technology,
+  Climate, Energy, Sports, Conflict, Diplomacy, Transport,
+  Society, Migration, Justice, Crime.
+- **14 drawn scenes** — four large features (Hamas chief killed in
+  Gaza, five tankers ablaze in Hormuz, Gambia counts votes, shark
+  attack in New South Wales) plus ten secondary-story drawings.
+- **THE DAY IN NUMBERS** — a six-stat strip (5 tankers, 12 killed in
+  Ukraine, 1.5M accounts deleted, Bitcoin below $42,000, 122
+  ransomware claims, 45C in South Australia).
+- A schematic world map with the 33 places where the news happened,
+  numbered to match the stories, plus a Middle-East zoom inset,
+  and a SUNDAY IN UTC timeline with the day's timed events (Gaza
+  strike ~01:00 UTC, Abu Dhabi GP 13:00 UTC, US 23-hour trading
+  from 21:00 ET).
+- **DATE CHECK** — eight plausible-but-wrong-dated stories that were
+  excluded (Reko Diq attack, Jikeng tunnel fire, F-16 down, Chelsea
+  3-0 Liverpool, Billie Holiday pardon, Gaia star map, Hadjar's
+  pole, RBI rate rise), plus the verification methodology.
 
 ## Run it
 
